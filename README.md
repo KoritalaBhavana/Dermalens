@@ -164,11 +164,10 @@ DermaLens AI is intended for educational and research purposes only. It is **not
 
 ## 👩‍💻 Author
 
-**Sravani**
+**Bhavana**
 
 Computer Science Engineering Student
 
-GitHub: https://github.com/xravanii
 
 ---
 
