@@ -79,7 +79,7 @@ DermaLens-AI
 Clone the repository
 
 ```bash
-git clone https://github.com/xravanii/DermaLens-AI.git
+git clone https://github.com/KoritalaBhavana/DermaLens-AI.git
 cd DermaLens-AI
 ```
 
